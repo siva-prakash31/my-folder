@@ -16,8 +16,8 @@ window.__ttdWorldCheck = 'main-world-active';
 
 // 1. Pre-fill your group's details here
 const pilgrims = [
-  // Keep idType as "Aadhar" (script will automatically match "Aadhaar Card")
-  // Replace with your exact 12 digits for EACH person.
+   // IMP: Select the gender and ID proof Manually in the Browser for Human interactive detection once other fields are filled automatically
+  
    { name: "Firstname Lastname", age: "30", gender: "Male", idType: "Aadhar", idNum: "123456789012" },
   { name: "Second Person", age: "28", gender: "Female", idType: "Aadhar", idNum: "123456789013" },
 ];
