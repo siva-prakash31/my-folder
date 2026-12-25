@@ -33,4 +33,5 @@ Follow these steps to load the extension in Google Chrome:
 2. Proceed through the booking process until you reach the **Pilgrim Details** page.
 3. You will see a **Fill Details** button injected onto the page.
 4. Click **Fill Details** to automatically populate the pilgrim form fields.
-5. Review the entered data and proceed to checkout.
+5. For each person, pick Gender, then Aadhaar Card manually in browser. The ID number should fill shortly afterwards based on the name.
+6. Review the entered data and proceed to checkout.
